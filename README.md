@@ -1,12 +1,11 @@
 # Odin Recipes
 
-## About
-A simple recipe website built with HTML. It has a home page
-that links to a separate page for each recipe.
-This is my first project in The Odin Project Foundations course.
+A simple recipe website built with plain HTML, as part of The Odin Project Foundations course. It has a home page that links to three recipe pages.
 
-## Skills I will practice
-- Writing the basic structure of an HTML page
-- Using headings, paragraphs, lists, images and links
-- Connecting several pages together
-- Saving my work with Git and pushing it to GitHub
+## Skills practised
+
+- HTML document structure
+- Headings, paragraphs and images
+- Ordered and unordered lists
+- Relative links between pages
+- Git, GitHub and GitHub Pages
